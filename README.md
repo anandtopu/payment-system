@@ -304,3 +304,10 @@ Expected:
 
 - `webhook-service` enqueues deliveries
 - failed deliveries are retried with backoff until success or max attempts
+
+## Related projects
+
+- [Distributed Job Scheduler](https://github.com/anandtopu/job-scheduler): FastAPI, Cassandra and Redis
+- [Distributed Rate Limiter](https://github.com/anandtopu/rate-limiter): FastAPI, Redis and Lua
+- [Local Delivery System](https://github.com/anandtopu/local-delivery): FastAPI, PostgreSQL, Redis and React
+- [Redis Patterns](https://github.com/anandtopu/redis-practice): Spring Boot examples
